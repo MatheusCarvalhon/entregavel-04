@@ -2,27 +2,6 @@
 
 Entregável 04 da atividade de React. O app usa React, Vite e Tailwind CSS para adicionar, concluir, reabrir, filtrar e excluir tarefas. A lista começa com quatro exemplos, e as alterações duram até recarregar a página.
 
-**Repositório da entrega:** [MatheusCarvalhon/entregavel-04](https://github.com/MatheusCarvalhon/entregavel-04)
-
-## Executar localmente
-
-Requer Node.js 20.19+ ou 22.12+ e npm.
-
-```bash
-git clone https://github.com/MatheusCarvalhon/entregavel-04.git
-cd entregavel-04
-npm ci
-npm run dev
-```
-
-Use o endereço exibido pelo Vite. Para gerar o build de produção, execute `npm run build`.
-
-## Roteiro da atividade
-
-1. **Estado no filho.** `Lista` mantinha as tarefas em seu próprio `useState`. Ela renderizava e alternava as tarefas sem disponibilizar o estado para `App`. [Primeiro commit do exercício](https://github.com/MatheusCarvalhon/entregavel-04/commit/6ccaa0e).
-2. **Estado no pai.** Na refatoração, `App` passou a manter a lista. `Formulario` recebe `onAdicionar`, e `Lista` recebe as tarefas por `props`, junto com `onAlternar` e `onRemover`. Um `useEffect` com `[pendentes]` sincroniza o título da aba com a contagem.
-3. **Timer.** `TempoNaPagina` inicia um `setInterval` em um efeito com `[]`, exibe o tempo transcorrido em `HH:MM:SS` e chama `clearInterval` na função de limpeza.
-
 ## Reflexão
 
 ### O que acontece se omitirmos o array de dependências do `useEffect`?
